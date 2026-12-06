@@ -1,0 +1,37 @@
+{
+  "name": "livro-pdf",
+  "version": "0.1.0",
+  "description": "Gera livros, ebooks e manuais em PDF a partir de arquivos Markdown, com servidor MCP local para a IA escrever o livro.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "livro-pdf": "dist/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "exemplo": "node scripts/build.mjs && node dist/cli.mjs build exemplo -o saida/exemplo.pdf",
+    "prints": "node scripts/prints.mjs",
+    "mcp": "node dist/cli.mjs mcp",
+    "prepare": "node scripts/build.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@react-pdf/renderer": "^4.9.2",
+    "pdf-lib": "^1.17.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.43",
+    "@types/react": "^19.3.3",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

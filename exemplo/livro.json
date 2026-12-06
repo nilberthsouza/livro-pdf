@@ -1,0 +1,29 @@
+{
+  "title": "Café em Casa",
+  "subtitle": "Guia prático do iniciante",
+  "author": "Livro de exemplo do livro-pdf",
+  "kicker": "Exemplo ilustrativo",
+  "date": "dezembro de 2026",
+  "version": "1.0",
+  "pageSize": "A4",
+  "cover": "capa.png",
+  "footer": "Café em Casa",
+  "disclaimer": "Este livro é um exemplo para mostrar o que o livro-pdf desenha. Os números dos gráficos são ilustrativos, não são pesquisa.",
+  "theme": {
+    "coverBg": "#111827",
+    "coverFg": "#ffffff",
+    "bands": ["#C9A54A", "#1B7A68", "#a78bfa", "#fb923c"]
+  },
+  "chapters": [
+    { "file": "01-por-que-cafe-em-casa.md", "area": "Parte I · Fundamentos" },
+    { "file": "02-equipamentos.md", "area": "Parte I · Fundamentos" },
+    { "file": "03-o-metodo.md", "area": "Parte II · Prática" },
+    { "file": "04-erros-comuns.md", "area": "Parte II · Prática" },
+    { "file": "05-rotina.md", "area": "Parte II · Prática" }
+  ],
+  "glossary": [
+    { "term": "Moagem", "meaning": "O tamanho dos grãos depois de moídos. Mais fina extrai mais rápido; mais grossa, mais devagar." },
+    { "term": "Extração", "meaning": "O quanto do café foi dissolvido na água. Pouca extração deixa a bebida ácida; muita, amarga." },
+    { "term": "Proporção", "meaning": "A relação entre a massa de café e o volume de água, por exemplo 1:16." }
+  ]
+}
